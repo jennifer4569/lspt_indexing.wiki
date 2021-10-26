@@ -25,8 +25,8 @@
 }
 ```
 
-# Preliminary Design (Component)
-
-# Preliminary Design (Index)
-## Index Score
+# Preliminary Design 
+## Component
+## Indexing
+### Index Score
 For example, calculating the score for this article about cats. We count the number of times “cat” occurs in the article, and give each of those occurrences a weight based on where they appeared. The weights here aren’t set, they’re only for the example. So based on this, “cat” appears in the title once and gets a multiplier of 3.
