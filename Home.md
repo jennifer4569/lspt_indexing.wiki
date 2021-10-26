@@ -49,7 +49,7 @@ Indexing Team Wiki (Team F) for CSCI4460 Large Scale Programming and Testing (LS
 * Offensive words are handled appropriately
 
 ## Considerations for Scaling Up
-  * Issues encountered
+* Issues encountered
   * Millions of queries
   * Index becomes too large to store in memory
   * Inverted lists for specific tokens become very long
