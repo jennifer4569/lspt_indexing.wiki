@@ -1,4 +1,3 @@
-# lspt_indexing Wiki
 Indexing Team Wiki (Team F) for CSCI4460 Large Scale Programming and Testing (LSPT)
 
 ## Team Members and Roles
@@ -48,3 +47,23 @@ Indexing Team Wiki (Team F) for CSCI4460 Large Scale Programming and Testing (LS
 * Handle multiple requests at a time
 * Handle multiple insertions at a time
 * Offensive words are handled appropriately
+
+## Considerations for Scaling Up
+  * Issues encountered
+  * Millions of queries
+  * Index becomes too large to store in memory
+  * Inverted lists for specific tokens become very long
+  * Various n-grams
+  * Various languages
+* Storage
+  * Insertion/sorting difficult on disk
+  * Extract blocks of memory
+  * Track modified indexes
+  * Merge modified indexes in memory with old data on disk
+* Strategies for scaling up
+  * Parallelization / Concurrency
+  * Distributed processing
+  * Compression
+  * Skipping
+  * Caching common queries
+  * Redundancy
