@@ -1,4 +1,5 @@
-# Indexing Team Wiki (Team F) for CSCI4460 Large Scale Programming and Testing (LSPT)
+# lspt_indexing Wiki
+Indexing Team Wiki (Team F) for CSCI4460 Large Scale Programming and Testing (LSPT)
 
 ## Team Members and Roles
 * **Tabitha Earls**: Project Manager, Developer, Research, Inter-Team Communication Lead
