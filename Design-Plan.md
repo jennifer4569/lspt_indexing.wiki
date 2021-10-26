@@ -1,8 +1,8 @@
 # Architectural Divisions
-![Architectural Divisions Diagram](https://github.com/jennifer4569/lspt_indexing/blob/main/wiki/images/design_plan/Architectural%20Divisions%20Diagram.png)
+![Architectural Divisions Diagram](https://github.com/jennifer4569/lspt_indexing/blob/main/wiki/images/design_plan/architectural_divisions.png)
 
 # API Specifications
-![API Specifications Table](https://github.com/jennifer4569/lspt_indexing/blob/main/wiki/images/design_plan/API%20Specifications%20Table.png)
+![API Specifications Table](https://github.com/jennifer4569/lspt_indexing/blob/main/wiki/images/design_plan/api_specs.png)
 
 ```
 // Returned JSON format getDocs..()
@@ -30,11 +30,11 @@
 
 # Preliminary Design 
 ## Component
-![Preliminary Design Diagram (Component)](https://github.com/jennifer4569/lspt_indexing/blob/main/wiki/images/design_plan/Preliminary%20Design%20Diagram%20(Component).png)
+![Preliminary Design Diagram (Component)](https://github.com/jennifer4569/lspt_indexing/blob/main/wiki/images/design_plan/prelim_design_component.png)
 
 ## Indexing
-![Preliminary Design Diagram (Indexing)](https://github.com/jennifer4569/lspt_indexing/blob/main/wiki/images/design_plan/Preliminary%20Design%20Diagram%20(Indexing).png)
+![Preliminary Design Diagram (Indexing)](https://github.com/jennifer4569/lspt_indexing/blob/main/wiki/images/design_plan/prelim_design_indexing.png)
 
 ### Index Score
 For example, calculating the score for this article about cats. We count the number of times “cat” occurs in the article, and give each of those occurrences a weight based on where they appeared. The weights here aren’t set, they’re only for the example. So based on this, “cat” appears in the title once and gets a multiplier of 3.
-![Index Score Example](https://github.com/jennifer4569/lspt_indexing/blob/main/wiki/images/design_plan/Index%20Score%20Example.png)
+![Index Score Example](https://github.com/jennifer4569/lspt_indexing/blob/main/wiki/images/design_plan/index_score.png)
