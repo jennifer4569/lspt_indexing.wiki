@@ -1,10 +1,10 @@
 # Indexing Team Wiki (Team F) for CSCI4460 Large Scale Programming and Testing (LSPT)
 
-## Team Members
-* Tabitha Earls: Project Manager, Developer, Research, Inter-Team Communication Lead
-* Elise Kulka: Developer, Minute-Keeper
-* Emily Martsolf: Developer, Code Organization / Quality Assurance
-* Jennifer Zhang: Developer, GitHub Organizer
+## Team Members and Roles
+* **Tabitha Earls**: Project Manager, Developer, Research, Inter-Team Communication Lead
+* **Elise Kulka**: Developer, Minute-Keeper
+* **Emily Martsolf**: Developer, Code Organization / Quality Assurance
+* **Jennifer Zhang**: Developer, GitHub Organizer
 
 ## What Does Indexing Do?
 * Goal: Make word look-up fast and efficient
