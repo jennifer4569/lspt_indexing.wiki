@@ -16,8 +16,7 @@ We are basing our coding standards on the [PEP 8 Style Guide](https://www.python
   * Class names should normally use the CapWords convention.
   * Names of type variables should also use CapWords.
   * Modules and package names should have short, all-lowercase names.
-  * “Function names should be lowercase, with words separated by underscores as necessary to improve readability.”
-  * “Variable names follow the same convention as function names.”
+  * Function names and variable names should be camelCase, with the first character being lowercase
   * For class methods and instances, use one leading underscore only for non-public methods and instance variables
   * Constants are written in all capital letters, with underscores separating words
   * All-caps global variables
